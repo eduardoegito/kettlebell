@@ -6,7 +6,6 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/gorilla/mux"
 	"github.com/eduardoegito/kettlebell/internal/db"
 	"github.com/eduardoegito/kettlebell/internal/model"
 )
@@ -26,9 +25,9 @@ func List(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 	tmpl.ExecuteTemplate(w, "layout", struct {
-		Title     string
-		Workouts  []model.Workout
-		ShowForm  bool
+		Title    string
+		Workouts []model.Workout
+		ShowForm bool
 	}{Title: "Kettlebell Swings", Workouts: workouts, ShowForm: true})
 }
 
