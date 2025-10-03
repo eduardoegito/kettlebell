@@ -6,8 +6,8 @@ import (
 	"os"
 
 	"github.com/gorilla/mux"
-	"github.com/meuusuario/kettlebell/internal/db"
-	"github.com/meuusuario/kettlebell/internal/handler"
+	"github.com/eduardoegito/kettlebell/internal/db"
+	"github.com/eduardoegito/kettlebell/internal/handler"
 )
 
 func main() {

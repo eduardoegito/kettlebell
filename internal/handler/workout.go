@@ -7,8 +7,8 @@ import (
 	"time"
 
 	"github.com/gorilla/mux"
-	"github.com/meuusuario/kettlebell/internal/db"
-	"github.com/meuusuario/kettlebell/internal/model"
+	"github.com/eduardoegito/kettlebell/internal/db"
+	"github.com/eduardoegito/kettlebell/internal/model"
 )
 
 var tmpl = template.Must(template.ParseFiles(

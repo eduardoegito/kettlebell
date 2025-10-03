@@ -4,8 +4,8 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/meuusuario/kettlebell/internal/db"
-	"github.com/meuusuario/kettlebell/internal/model"
+	"github.com/eduardoegito/kettlebell/internal/db"
+	"github.com/eduardoegito/kettlebell/internal/model"
 )
 
 // Report shows total reps per day within a period

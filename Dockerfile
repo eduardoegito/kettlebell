@@ -2,7 +2,7 @@
 FROM golang:1.22-alpine AS builder
 WORKDIR /app
 COPY . .
-RUN go mod download
+RUN apk add --no-cache git && go mod download
 RUN CGO_ENABLED=0 go build -o /kettlebell ./cmd/server
 
 # Runtime stage

@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: kettlebell
-        image: ghcr.io/meuusuario/kettlebell:latest   # altere para sua registry
+        image: ghcr.io/eduardoegito/kettlebell:latest   # altere para sua registry
         ports:
         - containerPort: 8080
         envFrom:
