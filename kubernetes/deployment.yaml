@@ -1,0 +1,29 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: kettlebell
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: kettlebell
+  template:
+    metadata:
+      labels:
+        app: kettlebell
+    spec:
+      containers:
+      - name: kettlebell
+        image: ghcr.io/meuusuario/kettlebell:latest   # altere para sua registry
+        ports:
+        - containerPort: 8080
+        envFrom:
+        - configMapRef:
+            name: kettlebell-config
+        resources:
+          requests:
+            cpu: 50m
+            memory: 128Mi
+          limits:
+            cpu: 200m
+            memory: 256Mi

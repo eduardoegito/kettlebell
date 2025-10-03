@@ -1,0 +1,31 @@
+{{define "content"}}
+{{if .ShowForm}}
+<form method="post" action="/workouts" class="mb-4">
+  <div class="row g-2 align-items-end">
+    <div class="col-4">
+      <label class="form-label">Data</label>
+      <input type="date" name="date" class="form-control" required>
+    </div>
+    <div class="col-4">
+      <label class="form-label">Repetições</label>
+      <input type="number" name="reps" min="1" class="form-control" required>
+    </div>
+    <div class="col-4">
+      <button class="btn btn-primary" type="submit">Registrar</button>
+    </div>
+  </div>
+</form>
+{{end}}
+
+{{range .Workouts}}
+<div class="tweet">
+  <div class="d-flex justify-content-between">
+    <strong>{{.Date.Format "02/01/2006"}}</strong>
+    <span>{{.Reps}} swings</span>
+  </div>
+  <small class="text-muted">adicionado em {{.CreatedAt.Format "02/01/2006 15:04"}}</small>
+</div>
+{{else}}
+<p>Nenhum treino registrado ainda.</p>
+{{end}}
+{{end}}
